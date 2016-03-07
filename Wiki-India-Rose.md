@@ -1,3 +1,5 @@
-## Wiki India Rose
+Bienvenue dans le Wiki développeur d'India Rose
+
+Voici quelques pages utiles :
 
 [Ressources Linguistiques](https://github.com/india-rose/xamarin-indiarose/wiki/Ressources-linguistiques)
