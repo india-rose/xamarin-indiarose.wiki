@@ -1,4 +1,4 @@
-Bienvenue dans le Wiki développeur d'India Rose
+###Bienvenue dans le Wiki développeur d'India Rose
 
 Voici quelques pages utiles :
 
