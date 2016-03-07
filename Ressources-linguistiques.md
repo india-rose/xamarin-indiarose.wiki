@@ -13,7 +13,7 @@ Voici la ligne à ajouter pour faire appel à une ressources :
 
 `Text="{Tr Ext, Uid=ID}"`
 
-### Depuis C#
+### Depuis des classes
 
 Voici la ligne à ajouter pour faire appel à une ressources : 
 
