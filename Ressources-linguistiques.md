@@ -19,4 +19,4 @@ Voici la ligne à ajouter pour faire appel à une ressources :
 
 `LocalizationService.GetString(ID,Ext);`
 
-Attention à l'accès à la LocalizationService (voir accéder à un service)
+Attention à l'accès à la LocalizationService ([voir accéder à un service](https://github.com/india-rose/xamarin-indiarose/wiki/Services#utilisation-de-services-existants))
