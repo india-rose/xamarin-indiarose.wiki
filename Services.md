@@ -24,6 +24,11 @@ Vous devez créez votre service dans la partie adéquat et qui doit implémenter
 
 Voici le détail suivant la partie de la position du Service et de la classe à hériter :
 
+|                    | Position                   | Classe à hériter |
+|-------------       | :-------------:            | :-------------: |
+|**Cross-Plateforme**| Common.IndiaRose.Services  | AbstractService  |
+|**Android**         | Android.Services.Android   | AbstractAndroidService |
+|**Windows**         | Windows8.Services.Tablet   |   |
 
 
 Vous n'avez plus qu'à implémenter vos méthodes !
