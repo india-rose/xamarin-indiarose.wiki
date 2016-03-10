@@ -2,6 +2,6 @@
 
 Voici quelques pages utiles :
 
-[Ressources Linguistiques](https://github.com/india-rose/xamarin-indiarose/wiki/Ressources-linguistiques)
++ [Ressources Linguistiques](https://github.com/india-rose/xamarin-indiarose/wiki/Ressources-linguistiques)
 
-[Services](https://github.com/india-rose/xamarin-indiarose/wiki/Services)
++ [Services](https://github.com/india-rose/xamarin-indiarose/wiki/Services)
