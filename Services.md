@@ -20,22 +20,22 @@ Par exemple pour le service qui gère les media l'interface se nommera **IMediaS
 
 ### Deuxième étape : implémenter le service
 
-Vous devez créez votre service dans la partie adéquat et qui doit implémenter l'interface faîte dans la précédente partie et doit hériter de la classe adéquat.
+Vous devez créez votre service dans la bonne partie et il doit implémenter l'interface faîte dans la précédente partie et doit hériter de la bonne classe.
 
-Voici le détail suivant la partie de la position du Service et de la classe à hériter :
-
-|                    | Position                   | Classe à hériter |
-|-------------       | :-------------:            | :-------------: |
-|**Cross-Plateforme**| Common.IndiaRose.Services  | AbstractService  |
-|**Android**         | Android.Services.Android   | AbstractAndroidService |
-|**Windows**         | Windows8.Services.Tablet   |   |
+L'emplacement et la classe à hériter sont détaillé en bas de page
 
 ### Troisième étape : enregistrer le service
 
 Sur chaque plateforme vous devez enregistrer votre service dans la classe Container (son emplacement est détaillé plus bas) dans la méthode Initialize.
 
 Pour cela il faut ajouter la ligne : 
-```csharp
-RegisterInstance<IEmailService>(new EmailService());
-```
-TODO a finir
+`RegisterInstance<InterfaceService>(InstanceClasseService);`
+
+
+# Détail dépendant de la plateforme
+
+|                    | Position                   | Classe à hériter       | Emplacement de Container |
+|-------------       | :-------------:            | :-------------:        | :-------------: |
+|**Cross-Plateforme**| Common.IndiaRose.Services  | AbstractService        | |
+|**Android**         | Android.Services.Android   | AbstractAndroidService | Android.Application.Android |
+|**Windows**         | Windows8.Services.Tablet   |                        | Windows8.Application.Tablet |
