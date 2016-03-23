@@ -30,5 +30,12 @@ Voici le détail suivant la partie de la position du Service et de la classe à 
 |**Android**         | Android.Services.Android   | AbstractAndroidService |
 |**Windows**         | Windows8.Services.Tablet   |   |
 
+### Troisième étape : enregistrer le service
 
-Vous n'avez plus qu'à implémenter vos méthodes !
+Sur chaque plateforme vous devez enregistrer votre service dans la classe Container (son emplacement est détaillé plus bas) dans la méthode Initialize.
+
+Pour cela il faut ajouter la ligne : 
+```csharp
+RegisterInstance<IEmailService>(new EmailService());
+```
+TODO a finir
