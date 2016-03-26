@@ -33,7 +33,7 @@ public const string CONST_VIEW ="Chaine_Unique_Désignant_La_Vue";
 
 Tout d'abord il faut créer une page Xml dans Android.Application.Android.Views. **(optionnel)**
 
-Ensuite il faut faire l'activité correspondante dans Android.Application.Android.Activities qui doit hériter de AbstractDialogFragmentBase`ou l'un de ses descendants.
+Ensuite il faut faire l'activité correspondante dans Android.Application.Android.Activities qui doit hériter de `AbstractDialogFragmentBase`ou l'un de ses descendants.
 
 
 Dans le Constructeur on peut lui attribuer quelques éléments de vue (les boutons ok, annuler, défaut, le titre etc)
