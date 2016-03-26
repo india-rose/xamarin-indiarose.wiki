@@ -33,7 +33,7 @@ public const string CONST_VIEW ="Chaine_Unique_Désignant_La_Vue";
 
 Tout d'abord il faut créer une page Xml dans Android.Application.Android.Views.
 
-Ensuite il faut faire l'activité correspondante dans Android.Application.Android.Activities.
+Ensuite il faut faire l'activité correspondante dans Android.Application.Android.Activities qui doit hériter de ActivityBase (ou l'un de ses descendants).
 
 Dans la plupart des cas on modifie le OnCreate de l'Activité pour lui donner cette forme là :
 
