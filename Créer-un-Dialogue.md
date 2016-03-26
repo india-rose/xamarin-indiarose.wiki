@@ -39,9 +39,11 @@ Ensuite il faut faire l'activité correspondante dans Android.Application.Androi
 Dans le Constructeur on peut lui attribuer quelques éléments de vue (les boutons ok, annuler, défaut, le titre etc)
 
 Ensuite il faut écrire la fonction `CreateViewModel()` en lui retournant le ViewModel.
+
 `return Container.Locator.NomViewModel;`
 
 Ensuite il faut écrire la méthode `CreateView`. Généralement on lui donne cette forme :
+
 `return inflate.Inflate(Resource.Layout.NomDeLeView,container,false);`
 
 Il faut ensuite ajouter la Vue dans le ActivityDescription.json (**seulement s'il y a un XML associé**). Il faut pour cela ajouter une entrée dans le `fileDescriptions`.
