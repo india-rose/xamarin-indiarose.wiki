@@ -73,6 +73,26 @@ Enfin, il faut modifier le fichier IndiaRoseApplication.cs pour y ajouter une li
 
 CONST_VIEW est la constante défini dans la partie ViewModel.
 
+# Créer la Vue Windows (WinRT)
+
+Tout d'abord il faut créer une page Xaml dans Windows8.Application.Tablet.Views. Cela vous créera la page Xaml et la classe associé.
+
+L'élément root de la page Xaml doit être changé en `mvvmPage`.
+
+Pour rajouter le lien vers le ViewModel il faut ajouter à l'élément mvvmPage la ligne :
+
+`DataContext="{Binding Source{StaticResource Locator}, Path=MonViewModel}"`
+
+Enfin il faut ajouter la page au dictionnaire des views. Pour cela il faut modifier le fichier Windows8.Application.Tablet.CompositionRoot.Boostrap.cs.
+
+Dans le dictionnaire views il faut ajouter :
+
+```csharp
+{ViewKey.CONST_VIEW, typeof(ClasseView)}
+```
+
+CONST_VIEW est la constante défini dans la partie ViewModel.
+
 # Naviguer entre les Pages
 
 Voir [How to use NavigationService](https://github.com/Julien-Mialon/StormXamarin/wiki/How-to-use-NavigationService) de Storm par Julien Mialon
