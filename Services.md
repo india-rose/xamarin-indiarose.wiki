@@ -38,4 +38,4 @@ Pour cela il faut ajouter la ligne :
 |-------------       | :-------------:            | :-------------:        | :-------------: |
 |**Cross-Plateforme**| Common.IndiaRose.Services  | AbstractService        | |
 |**Android**         | Android.Services.Android   | AbstractAndroidService | Android.Application.Android |
-|**Windows**         | Windows8.Services.Tablet   |                        | Windows8.Application.Tablet |
+|**Windows**         | Windows8.Services.Tablet   |                        | Windows8.Application.Tablet.CompositionRoot |
