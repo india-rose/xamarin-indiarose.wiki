@@ -73,6 +73,28 @@ Enfin, il faut modifier le fichier IndiaRoseApplication.cs pour y ajouter une li
 
 CONST_VIEW est la constante défini dans la partie ViewModel.
 
+# Créer un Dialogue Windows
+
+Tout d'abord il faut créer une page Xaml dans Windows8.Application.Tablet.Views. Cela vous créera la page Xaml et la classe associé.
+
+L'élément root de la page Xaml doit être changé en `mvvm:DialogPage`.
+
+Pour rajouter le lien vers le ViewModel il faut ajouter à l'élément DialogPage la ligne :
+
+`DataContext="{Binding Source{StaticResource Locator}, Path=MonViewModel}"`
+
+Ensuite dans la classe, au constructeur de base auto-généré il faut rajouter `: base(TailleSouhaité)` pour que le dialogue ait la taille voulu
+
+Enfin il faut ajouter le dialogue au dictionnaire des dialogues. Pour cela il faut modifier le fichier Windows8.Application.Tablet.CompositionRoot.Boostrap.cs.
+
+Dans le dictionnaire dialogs il faut ajouter :
+
+```csharp
+{Dialogs.CONST_VIEW, typeof(ClasseView)}
+```
+
+CONST_VIEW est la constante défini dans la partie ViewModel.
+
 # Naviguer entre les Pages
 
 Voir [How to use NavigationService](https://github.com/Julien-Mialon/StormXamarin/wiki/How-to-use-NavigationService#message-dialogs) de Storm par Julien Mialon
