@@ -23,11 +23,11 @@ Toutes les propriétés public seront modifiable directement avec les XML !
 
 Tout d'abord, il faut créer une nouvelle classe dans Windows8.Framework.Tablet.Views. Cette classe doit hériter de `UIElement` ou l'un de ses descendants
 
-Ensuite dans les Xaml, pour utiliser cette vue vous devez ajouter la ligne :
+Ensuite dans les Xaml, pour utiliser cette vue vous devez ajouter la ligne dans `mvvm:MvvmPage` :
 
 `xmlns:view="using:IndiaRose.Framework.Views"`
 
-Vous pouvez maintenant utiliser votre view de cette manière dans `mvvm:MvvmPage` :
+Vous pouvez maintenant utiliser votre view de cette manière :
 ```xml
 <view:MaVueCustom></view:MaVueCustom>
 ```
