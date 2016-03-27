@@ -18,3 +18,18 @@ Au début du fichier dans la partie `aliases`, il faut ajouter un élément comm
 Il ne vous reste plus qu'à écrire le fonctionnement de votre vue.
 
 Toutes les propriétés public seront modifiable directement avec les XML !
+
+# Sous Windows 8.1
+
+Tout d'abord, il faut créer une nouvelle classe dans Windows8.Framework.Tablet.Views. Cette classe doit hériter de `UIElement` ou l'un de ses descendants
+
+Ensuite dans les Xaml, pour utiliser cette vue vous devez ajouter la ligne :
+
+`xmlns:view="using:IndiaRose.Framework.Views"`
+
+Vous pouvez maintenant utiliser votre view de cette manière dans `mvvm:MvvmPage` :
+```xml
+<view:MaVueCustom></view:MaVueCustom>
+```
+
+Toutes les propriétés public seront modifiable directement dans le Xaml !
