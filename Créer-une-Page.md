@@ -77,9 +77,9 @@ CONST_VIEW est la constante défini dans la partie ViewModel.
 
 Tout d'abord il faut créer une page Xaml dans Windows8.Application.Tablet.Views. Cela vous créera la page Xaml et la classe associé.
 
-L'élément root de la page Xaml doit être changé en `mvvmPage`.
+L'élément root de la page Xaml doit être changé en `mvvm:MvvmPage`.
 
-Pour rajouter le lien vers le ViewModel il faut ajouter à l'élément mvvmPage la ligne :
+Pour rajouter le lien vers le ViewModel il faut ajouter à l'élément MvvmPage la ligne :
 
 `DataContext="{Binding Source{StaticResource Locator}, Path=MonViewModel}"`
 
